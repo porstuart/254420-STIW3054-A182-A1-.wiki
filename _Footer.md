@@ -8,4 +8,4 @@
 
 4. Mike Cohn(2005). Estimating With Use Case Points. Retrieved from https://www.mountaingoatsoftware.com/articles/estimating-with-use-case-points
 
-5. An important part of the decision-making around starting a new software development project is what it will cost.(https://www.ibm.com/developerworks/rational/library/edge/09/mar09/collaris_dekker/index.html)
+5. An important part of the decision-making around starting a new software development project is what it will cost. (https://www.ibm.com/developerworks/rational/library/edge/09/mar09/collaris_dekker/index.html)
